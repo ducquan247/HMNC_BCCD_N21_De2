@@ -1,0 +1,3 @@
+data/*.xls
+results/cache/
+__pycache__/
