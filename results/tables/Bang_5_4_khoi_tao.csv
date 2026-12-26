@@ -1,0 +1,6 @@
+﻿Khởi tạo,AUC kiểm định,Số hàng khác nhau của W(1) (/32),ĐLC giữa các nút ẩn,Epoch tốt nhất
+zero,0.5,1,0.0,2
+const,0.6271,1,0.0,100
+small,0.7759,32,0.0568,49
+xavier,0.7755,32,0.1657,22
+he,0.7754,32,0.2175,22

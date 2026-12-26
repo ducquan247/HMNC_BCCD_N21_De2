@@ -1,0 +1,8 @@
+﻿Đại lượng,Giá trị
+"Sai số tương đối gradient (50 mẫu, float64)",4.057938578170034e-10
+J của nghiệm tự cài đặt,0.43539001699959207
+J của scikit-learn (C = 1/(nλ)),0.43539001699968505
+max |w_tự_cài − w_sklearn|,4.684504120944233e-06
+AUC kiểm định - tự cài đặt,0.7668345279797403
+AUC kiểm định - scikit-learn,0.7668343663881798
+|Chênh lệch AUC|,1.6159156046580136e-07

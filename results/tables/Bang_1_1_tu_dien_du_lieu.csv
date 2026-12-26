@@ -1,0 +1,13 @@
+﻿Biến,Ý nghĩa,Đơn vị,Kiểu,Thang đo
+LIMIT_BAL,Hạn mức tín dụng (cá nhân và gia đình),Đài tệ (NT$),số nguyên,tỉ lệ
+SEX,"Giới tính: 1 nam, 2 nữ",-,phân loại,định danh
+EDUCATION,"Học vấn: 1 cao học, 2 đại học, 3 phổ thông, 4 khác",-,phân loại,định danh*
+MARRIAGE,"Hôn nhân: 1 đã kết hôn, 2 độc thân, 3 khác",-,phân loại,định danh
+AGE,Tuổi,năm,số nguyên,tỉ lệ
+PAY_0,Tình trạng trả nợ tháng 9/2005,mã,số nguyên,thứ bậc
+PAY_2 … PAY_6,"Tình trạng trả nợ tháng 8 … 4/2005: -2 không chi tiêu, -1 trả đủ, 0 trả tối thiểu, k chậm k tháng",mã,số nguyên,thứ bậc
+BILL_AMT1,Dư nợ trên sao kê tháng 9/2005,NT$,số nguyên (có âm),khoảng
+BILL_AMT2 … BILL_AMT6,Dư nợ trên sao kê tháng 8 … 4/2005,NT$,số nguyên (có âm),khoảng
+PAY_AMT1,Số tiền đã trả trong tháng 9/2005,NT$,số nguyên ≥ 0,tỉ lệ
+PAY_AMT2 … PAY_AMT6,Số tiền đã trả trong tháng 8 … 4/2005,NT$,số nguyên ≥ 0,tỉ lệ
+DEFAULT,"Vỡ nợ tháng tới (default payment next month): 1 có, 0 không",-,nhị phân,định danh

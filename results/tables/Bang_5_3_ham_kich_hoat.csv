@@ -1,0 +1,4 @@
+﻿Kích hoạt ẩn,Khởi tạo,AUC kiểm định (TB),AUC (ĐLC),Epoch tốt nhất (TB)
+sigmoid,xavier,0.7756,0.0007,99.3333
+tanh,xavier,0.7762,0.0005,23.3333
+relu,he,0.7748,0.0011,19.6667

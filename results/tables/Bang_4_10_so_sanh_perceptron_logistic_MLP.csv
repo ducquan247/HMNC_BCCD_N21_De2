@@ -1,0 +1,4 @@
+﻿Mô hình,AUC,Accuracy,Precision,Recall,F1,Tỉ lệ dự đoán vỡ nợ
+Perceptron (Pocket),0.7096,0.8128,0.6288,0.3756,0.4703,0.1322
+Hồi quy logistic (GD),0.7668,0.8041,0.6044,0.3318,0.4284,0.1215
+MLP tự cài đặt,0.7775,0.8136,0.6495,0.3424,0.4484,0.1166

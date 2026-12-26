@@ -1,0 +1,4 @@
+﻿Mô hình,R²,Hệ số chặn A,Hệ số góc B,Brier
+Logistic GD - gốc + mới,0.9392,0.0029,1.005,0.1405
+Thẻ điểm (logistic trên WoE),0.9503,0.0062,0.9948,0.1378
+MLP tự cài đặt,0.9527,0.0115,1.0068,0.1367

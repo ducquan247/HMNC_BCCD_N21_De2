@@ -1,0 +1,4 @@
+﻿So sánh,Hiệu AUC,CI95 thấp (bootstrap ghép cặp),CI95 cao,p (bootstrap),z DeLong,p DeLong
+MLP − Logistic (gốc + mới),0.0079,-0.0001,0.0164,0.054,2.0663,0.0388
+Logistic (gốc + mới) − Logistic (gốc),0.0368,0.0262,0.0482,0.0,6.6912,0.0
+MLP − Thẻ điểm WoE,0.0032,-0.0054,0.0117,0.41,0.7844,0.4328

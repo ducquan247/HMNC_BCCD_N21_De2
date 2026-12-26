@@ -1,0 +1,12 @@
+﻿Biến,Số nhóm,IV,WoE đơn điệu,Kiểu phân nhóm
+PAY_0,5,0.8745,không,cat
+PAY_2,4,0.5689,không,cat
+N_LATE,6,0.8888,có,cat
+LOG_PAYAMT_MEAN,6,0.2002,có,num
+LIMIT_BAL,6,0.16,có,num
+UTIL_MEAN,6,0.1298,không,num
+PAY_RATIO1,4,0.0994,không,num
+BILL_SLOPE,6,0.0709,không,num
+N_PAIDFULL,7,0.059,không,cat
+AGE,6,0.0165,không,num
+EDUCATION,3,0.0146,không,cat

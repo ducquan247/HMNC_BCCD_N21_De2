@@ -1,0 +1,8 @@
+﻿Đại lượng,So sánh,PSI
+PD của MLP,huấn luyện → kiểm tra,0.0029
+PD của MLP,huấn luyện → kiểm định,0.0006
+Điểm thẻ điểm,huấn luyện → kiểm tra,0.0029
+LIMIT_BAL,huấn luyện → kiểm tra,0.002
+PAY_0,huấn luyện → kiểm tra,0.0016
+UTIL_MEAN,huấn luyện → kiểm tra,0.0021
+AGE,huấn luyện → kiểm tra,0.0018

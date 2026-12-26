@@ -1,0 +1,10 @@
+﻿Mô hình,Ngưỡng,τ,Chi phí kiểm định,Chi phí kiểm tra,FN kiểm tra,FP kiểm tra,Tỉ lệ can thiệp (kiểm tra)
+Logistic GD - gốc + mới,τ* = 1/6 (lý thuyết),0.1667,3329.0,3527.0,421,1422,0.3883
+Logistic GD - gốc + mới,τ tối ưu trên kiểm định,0.1633,3315.0,3520.0,411,1465,0.3971
+Logistic GD - gốc + mới,"τ = 0,5",0.5,4718.0,4864.0,922,254,0.1098
+Thẻ điểm (logistic trên WoE),τ* = 1/6 (lý thuyết),0.1667,3443.0,3451.0,416,1371,0.3806
+Thẻ điểm (logistic trên WoE),τ tối ưu trên kiểm định,0.1436,3309.0,3437.0,315,1862,0.4794
+Thẻ điểm (logistic trên WoE),"τ = 0,5",0.5,4408.0,4550.0,861,245,0.1185
+MLP tự cài đặt,τ* = 1/6 (lý thuyết),0.1667,3279.0,3426.0,382,1516,0.4105
+MLP tự cài đặt,τ tối ưu trên kiểm định,0.1675,3267.0,3416.0,382,1506,0.4088
+MLP tự cài đặt,"τ = 0,5",0.5,4605.0,4628.0,885,203,0.1075

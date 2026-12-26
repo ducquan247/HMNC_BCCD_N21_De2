@@ -1,0 +1,7 @@
+﻿Đại lượng,Giá trị
+Số lần cập nhật (η = 1),14577
+"Số lần cập nhật (η = 0,01)",14577
+"min / max của w̃(η=0,01) / w̃(η=1) (thành phần khác 0)",0.010000 / 0.010000
+"max |w̃(η=0,01) − 0,01·w̃(η=1)|",2.43e-15
+Dự đoán trên tập huấn luyện giống hệt nhau,True
+"Lỗi Pocket (η = 1 / η = 0,01)",3345 / 3345

@@ -1,0 +1,3 @@
+﻿Dữ liệu,Lỗi PLA epoch 10 (TB),Lỗi PLA epoch 10 (ĐLC),Lỗi Pocket epoch 10 (TB),Lỗi Pocket epoch 10 (ĐLC),Lỗi PLA TB 10 epoch (TB),Lỗi PLA TB 10 epoch (ĐLC),Số cập nhật (TB),Số cập nhật (ĐLC),AUC kiểm định (Pocket) (TB),AUC kiểm định (Pocket) (ĐLC)
+z-score,5023.8,1127.8152,3330.8,23.1991,5100.12,257.8634,48655.4,148.7558,0.7149,0.0203
+không chuẩn hóa,5773.6,2004.8103,3945.2,7.5961,6377.5,996.3096,55734.2,129.6426,0.6624,0.0089

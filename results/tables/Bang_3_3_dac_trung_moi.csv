@@ -1,0 +1,14 @@
+﻿Đặc trưng mới,Công thức,Ý nghĩa,Biến gốc so sánh,Fisher gốc,Fisher mới,IV gốc,IV mới
+UTIL1,BILL_AMT1 / LIMIT_BAL,Tỉ lệ sử dụng hạn mức tháng gần nhất,BILL_AMT1,0.0011,0.0225,0.0179,0.0673
+UTIL_MEAN,mean(BILL_AMT1..6) / LIMIT_BAL,Tỉ lệ sử dụng hạn mức trung bình 6 tháng,BILL_AMT1,0.0011,0.039,0.0179,0.1298
+PAY_RATIO1,"min(PAY_AMT1 / BILL_AMT2, 1); =1 nếu BILL_AMT2<=0",Tỉ lệ thanh toán sao kê tháng trước (tháng gần nhất),PAY_AMT1,0.0272,0.0345,0.1746,0.0994
+PAY_RATIO_MEAN,"trung bình k=1..5 của min(PAY_AMTk / BILL_AMTk+1, 1)",Tỉ lệ thanh toán trung bình 5 kỳ,PAY_AMT1,0.0272,0.0326,0.1746,0.0892
+N_LATE,số k có PAY_k >= 1,Số tháng chậm trả trong 6 tháng,PAY_0,0.2807,0.3941,0.8745,0.8888
+MAX_LATE,"max(0, max_k PAY_k)",Mức chậm trả lớn nhất (tháng),PAY_0,0.2807,0.4043,0.8745,0.7874
+LATE_STREAK,"số tháng liên tiếp gần nhất có PAY >= 1, tính từ tháng 9",Chuỗi chậm trả liên tiếp gần nhất,PAY_0,0.2807,0.3089,0.8745,0.7775
+BILL_SLOPE,hệ số góc hồi quy BILL theo tháng (4->9) / LIMIT_BAL,Xu hướng dư nợ (dương = nợ đang tăng),BILL_AMT1,0.0011,0.001,0.0179,0.0709
+LOG_LIMIT,ln(LIMIT_BAL),Hạn mức theo thang log (giảm lệch phải),LIMIT_BAL,0.0728,0.0873,0.16,0.16
+LOG_PAYAMT_MEAN,ln(1 + mean(PAY_AMT1..6)),Mức thanh toán trung bình (thang log),PAY_AMT1,0.0272,0.0728,0.1746,0.2002
+N_PAIDFULL,số k có PAY_k = -1,Số tháng trả đủ toàn bộ dư nợ,PAY_0,0.2807,0.0246,0.8745,0.059
+N_NOCONS,số k có PAY_k = -2,Số tháng không phát sinh chi tiêu,PAY_0,0.2807,0.003,0.8745,0.034
+AGE_DEV2,(AGE - 35)^2 / 100,"Độ lệch tuổi khỏi 35 (quan hệ chữ U, Hình 1.5)",AGE,0.0006,0.0053,0.0165,0.0164

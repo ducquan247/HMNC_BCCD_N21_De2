@@ -1,0 +1,4 @@
+﻿Mô hình,AUC kiểm định (TB 3 hạt giống),ĐLC,Số epoch
+MLP tự cài đặt (momentum),0.7771,0.0003,60
+scikit-learn MLPClassifier (sgd + momentum),0.7761,0.0003,30
+scikit-learn MLPClassifier (adam),0.7771,0.0015,25

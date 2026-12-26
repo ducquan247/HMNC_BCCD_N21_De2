@@ -1,0 +1,6 @@
+﻿Đại lượng,Giá trị
+"cos(w từ eigh(S_B, S_W), w = S_W^-1(m1 − m0))",1.0
+"cos(w tự cài, w sklearn LDA)",1.0
+Trị riêng tổng quát lớn nhất λ1,8.2e-05
+AUC kiểm định của điểm chiếu LDA,0.764911
+AUC kiểm định của sklearn LDA,0.764911
